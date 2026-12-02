@@ -1401,7 +1401,7 @@
     "demoNote": "GitHub profile README and its Pages URL.",
     "status": "Profile infrastructure",
     "featured": false,
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "cover": "assets/projects/itssourov13/cover.webp",
     "screenshots": [],
     "gallery": [
@@ -1441,7 +1441,7 @@
     "demoNote": "No live deployment is linked automatically. Add a public HTTPS preview only after verifying anonymous access and safety.",
     "status": "Active development",
     "featured": false,
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "githubRepo": "bd-admission-app",
     "syncMode": "github",
     "cover": "assets/projects/bd-admission-app/cover.webp",
